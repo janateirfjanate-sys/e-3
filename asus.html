@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCHub</title>
+   
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+    <!-- Font Awesome for icons -->
+ 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <!-- aos css -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container ">
+            <!-- Logo on Left -->
+            <a class="navbar-brand pchub-logo" href="#">
+                <span class="pchub-logo-svg" style="display:flex;align-items:center;">
+                    <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <radialGradient id="logoGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#1da1f2" stop-opacity="0.8" />
+                                <stop offset="100%" stop-color="#0d1b2a" stop-opacity="0" />
+                            </radialGradient>
+                        </defs>
+                        <circle cx="19" cy="19" r="19" fill="url(#logoGlow)" />
+                        <circle cx="19" cy="19" r="15" fill="#1da1f2" />
+                        <rect class="logo-rect" x="10" y="17" width="18" height="4" rx="2" fill="#fff" />
+                        <rect class="logo-rect" x="18" y="10" width="4" height="18" rx="2" fill="#fff" />
+                    </svg>
+                </span>
+                <span class="pchub-logo-text">
+                    <span class="pc">PC</span>
+                    <span class="logo-bar"></span>
+                    <span class="hub">Hub</span>
+                </span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-3">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <!-- Categories Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <div class="row">
+                                <div class="col-md-3 mb-3 mb-md-0">
+                                    <h6 class="dropdown-header text-white">Laptops</h6>
+                                    <a class="dropdown-item mb-1" href="#">HP</a>
+                                    <a class="dropdown-item mb-1" href="#">Dell</a>
+                                    <a class="dropdown-item mb-1" href="index.html">Lenovo</a>
+                                    <a class="dropdown-item mb-1" href="/asus.html">Asus</a>
+                                </div>
+                                <div class="col-md-3 mb-3 mb-md-0">
+                                    <h6 class="dropdown-header text-white">PC</h6>
+                                    <a class="dropdown-item mb-1" href="#">Gaming</a>
+                                    <a class="dropdown-item mb-1" href="#">Normal</a>
+                                    <h6 class="dropdown-header text-white mt-3">Monitors</h6>
+                                    <a class="dropdown-item mb-1" href="#">Samsung</a>
+                                    <a class="dropdown-item mb-1" href="#">LG</a>
+                                    <a class="dropdown-item mb-1" href="#">Dell</a>
+                                    <a class="dropdown-item mb-1" href="#">ASUS</a>
+                                </div>
+                                <div class="col-md-3 mb-3 mb-md-0">
+                                    <h6 class="dropdown-header text-white">Accessories</h6>
+                                    <a class="dropdown-item mb-1" href="#">Mouse</a>
+                                    <a class="dropdown-item mb-1" href="#">Keyboard</a>
+                                    <a class="dropdown-item mb-1" href="#">Headphones</a>
+                                    <a class="dropdown-item mb-1" href="#">Webcam</a>
+                                    <a class="dropdown-item mb-1" href="#">Speakers</a>
+                                </div>
+                                <div class="col-md-3 mb-3 mb-md-0">
+                                    <h6 class="dropdown-header text-white">Graphics Cards</h6>
+                                    <a class="dropdown-item mb-1" href="#">NVIDIA</a>
+                                    <a class="dropdown-item mb-1" href="#">AMD</a>
+                                    <a class="dropdown-item mb-1" href="#">ASUS</a>
+                                    <a class="dropdown-item mb-1" href="#">MSI</a>
+                                </div>
+                            </div>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">FAQs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-light ms-3" href="#">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section>
+        <h1 class="text-center fw-bolder display-1">ASUS LAPTOP</h1>
+    </section>
+   <div class="container py-5">
+     <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="/asus  slid.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/slide 2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="asus slid3.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+   </div>
+
+   
+<section id="collection">
+  <div class="container py-5">
+    <div class="row  flex-row align-items-center g-5 text-black ">
+<!-- Card 1 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="flip-down"data-aos-duration="3000">
+  <img src="/asus 1.webp" class="card-img-top " alt="Card 1" >
+  <div class="card-body">
+    <h5 class="card-title">Zenbook</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal1">Read More</button>
+  </div>
+</div>
+</div>
+
+<!-- Modal 1 -->
+<div class="modal fade" id="modal1" tabindex="-1" aria-labelledby="modal1Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content ">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal1Label">Zenbook</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>The elegant Zenbook is compact, ultrathin and light, featuring the best laptop technology, NanoEdge displays, precision craftsmanship, uncompromising performance, and innovation. It's designed to bring out the very best in you.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Card 2 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="flip-down"data-aos-duration="3000">
+  <img src="/asus 2.webp" class="card-img-top" alt="Card 2">
+  <div class="card-body">
+    <h5 class="card-title">Vivobook</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal2">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="modal2Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal2Label">Vivobook</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>With diverse color options and unique design details, Vivobook is the best laptop for adding flair and dynamism to daily computing, with the power you need to get things don</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Card 3 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="flip-down"data-aos-duration="3000">
+  <img src="/asus 3.jpg" class="card-img-top" alt="Card 3">
+  <div class="card-body">
+    <h5 class="card-title">Asus TUF  Gaming Laptop </h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal3">Read More</button>
+  </div>
+</div>
+
+</div>
+<!-- Modal 3 -->
+<div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="modal3Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal3Label">Asus TUF  Gaming Laptop </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>
+            Asus TUF F17 FX707VU Gaming Laptop - Raptor Lake - 13th Gen Ci7 13620H Processor 16-GB 512-GB SSD 6-GB NVIDIA GeForce RTX4050 GDDR6 GC 17.3" Full HD 1080p IPS 144Hz G-Sync Display DolbyAtmos 1-Zone RGB BKB (Mecha Grey, 2 Years ASUS Direct Local Warranty)
+            Rs. 328,000.00
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 4 -->
+<div class="col-12 col-md-6 col-lg-4 ">
+  <div class="card" data-aos="flip-down"data-aos-duration="3000">
+  <img src="/asus 4.jpg" class="card-img-top" alt="Card 4">
+  <div class="card-body">
+    <h5 class="card-title">ASUS Republic of Gamers G751JY</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal4">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 4 -->
+<div class="modal fade" id="modal4" tabindex="-1" aria-labelledby="modal4Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal4Label">ASUS Republic of Gamers G751JY 17-inch Gaming Laptop Review</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>There are gaming laptops, and then there are uncompromising gaming laptops. ASUS’ ROG G751JY falls into the latter category for a number of different reasons, with a great one being that it packs some seriously powerful hardware under its hood. How does a 1GB/s SSD sound? 24GB of RAM? GTX 980M? Exactly. Read on!
+          </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 5 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card"data-aos="flip-down"data-aos-duration="3000">
+  <img src="/asus 5.jpg" class="card-img-top" alt="Card 5">
+  <div class="card-body">
+    <h5 class="card-title">ASUS ZenBook S
+UX392</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal5">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 5 -->
+<div class="modal fade" id="modal5" tabindex="-1" aria-labelledby="modal5Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal5Label">ASUS ZenBook S
+UX392</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <ul>
+              <li>Compact body design with just 12.9mm slim and 1.1kg lightweight</li>
+              <li>Frameless NanoEdge display with ultraslim 2.5mm side bezels and 97% screen-to-body ratio</li>
+              <li>Military-grade MIL-STD-810G durability with rugged CNC-milled unibody construction</li>
+            </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 6 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="flip-down"data-aos-duration="3000">
+  <img src="/asus 6.jpg" class="card-img-top" alt="Card 6">
+  <div class="card-body">
+    <h5 class="card-title">ASUS 9560NGW Core i3 8TH</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal6">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 6 -->
+<div class="modal fade" id="modal6" tabindex="-1" aria-labelledby="modal6Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal6Label">ASUS 9560NGW Core i3 8TH Generation</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+       <p>
+        ASUS 9560NGW Core i3 8TH Generation 4GB RAM 128 SSD HARD 13-T+X360 Display
+₨.53,000
+       </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 7 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="flip-down"data-aos-duration="3000">
+  <img src="/asus 8.jpg" class="card-img-top" alt="Card 7">
+  <div class="card-body">
+    <h5 class="card-title">ASUS ExpertBook B1 B1500 review</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal5">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 7 -->
+<div class="modal fade" id="modal7" tabindex="-1" aria-labelledby="modal7Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal7Label">ASUS ExpertBook B1 B1500 review</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+          <p>
+            ndeed, the ExpertBook B1 B1500 doesn’t have the tradition of the ThinkPads and Latitudes out there, but it clearly has the potential. ASUS has outfitted their laptop with up to a Core i7-1165G7, and an optional GeForce MX330 graphics card.
+          </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 8 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card"data-aos="flip-down"data-aos-duration="3000">
+  <img src="/asus 9.jpg" class="card-img-top" alt="Card 8">
+  <div class="card-body">
+    <h5 class="card-title">ASUS ExpertBook B1 </h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal8">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 8 -->
+<div class="modal fade" id="modal8" tabindex="-1" aria-labelledby="modal8Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal8Label">ASUS ExpertBook B1 </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+      <p>The ExpertBook lineup is categorized into Premium, Advanced, and Essential tiers. The higher the number, the more upscale the category, so the B1 falls into the Essential line as the base model. It’s available with either 12th or 13th-generation Intel Core processors. To keep things current, we’ll opt for the newer CPU.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Card 8 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card"data-aos="flip-down"data-aos-duration="3000">
+  <img src="/asus 10.jpg" class="card-img-top" alt="Card 9">
+  <div class="card-body">
+    <h5 class="card-title">ASUS E510 Ultra Thin and Light </h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal9">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 9-->
+<div class="modal fade" id="modal9" tabindex="-1" aria-labelledby="modal9Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal9Label">ASUS E510 Ultra Thin and Light </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+      <p>ASUS E510 Ultra Thin and Light 15.6" HD Laptop, Intel Celeron N4020, 4GB RAM, 256GB PCle SSD, 180° Hinge, Windows 10 Home, Star Black
+    </div>
+  </div>
+</div>
+
+
+
+    </div>
+  </div>
+
+      
+   
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- aos javascript -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+
+</html>  

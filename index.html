@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCHub</title>
+  
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+ 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <!-- aos css -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container ">
+            <!-- Logo on Left -->
+            <a class="navbar-brand pchub-logo" href="#">
+                <span class="pchub-logo-svg" style="display:flex;align-items:center;">
+                    <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <radialGradient id="logoGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#1da1f2" stop-opacity="0.8" />
+                                <stop offset="100%" stop-color="#0d1b2a" stop-opacity="0" />
+                            </radialGradient>
+                        </defs>
+                        <circle cx="19" cy="19" r="19" fill="url(#logoGlow)" />
+                        <circle cx="19" cy="19" r="15" fill="#1da1f2" />
+                        <rect class="logo-rect" x="10" y="17" width="18" height="4" rx="2" fill="#fff" />
+                        <rect class="logo-rect" x="18" y="10" width="4" height="18" rx="2" fill="#fff" />
+                    </svg>
+                </span>
+                <span class="pchub-logo-text">
+                    <span class="pc">PC</span>
+                    <span class="logo-bar"></span>
+                    <span class="hub">Hub</span>
+                </span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-3">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <!-- Categories Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <div class="row">
+                                <div class="col-md-3 mb-3 mb-md-0">
+                                    <h6 class="dropdown-header text-white">Laptops</h6>
+                                    <a class="dropdown-item mb-1" href="#">HP</a>
+                                    <a class="dropdown-item mb-1" href="#">Dell</a>
+                                    <a class="dropdown-item mb-1" href="index.html">Lenovo</a>
+                                    <a class="dropdown-item mb-1" href="asus.html">Asus</a>
+                                </div>
+                                <div class="col-md-3 mb-3 mb-md-0">
+                                    <h6 class="dropdown-header text-white">PC</h6>
+                                    <a class="dropdown-item mb-1" href="#">Gaming</a>
+                                    <a class="dropdown-item mb-1" href="#">Normal</a>
+                                    <h6 class="dropdown-header text-white mt-3">Monitors</h6>
+                                    <a class="dropdown-item mb-1" href="#">Samsung</a>
+                                    <a class="dropdown-item mb-1" href="#">LG</a>
+                                    <a class="dropdown-item mb-1" href="#">Dell</a>
+                                    <a class="dropdown-item mb-1" href="#">ASUS</a>
+                                </div>
+                                <div class="col-md-3 mb-3 mb-md-0">
+                                    <h6 class="dropdown-header text-white">Accessories</h6>
+                                    <a class="dropdown-item mb-1" href="#">Mouse</a>
+                                    <a class="dropdown-item mb-1" href="#">Keyboard</a>
+                                    <a class="dropdown-item mb-1" href="#">Headphones</a>
+                                    <a class="dropdown-item mb-1" href="#">Webcam</a>
+                                    <a class="dropdown-item mb-1" href="#">Speakers</a>
+                                </div>
+                                <div class="col-md-3 mb-3 mb-md-0">
+                                    <h6 class="dropdown-header text-white">Graphics Cards</h6>
+                                    <a class="dropdown-item mb-1" href="#">NVIDIA</a>
+                                    <a class="dropdown-item mb-1" href="#">AMD</a>
+                                    <a class="dropdown-item mb-1" href="#">ASUS</a>
+                                    <a class="dropdown-item mb-1" href="#">MSI</a>
+                                </div>
+                            </div>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">FAQs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-light ms-3" href="#">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section>
+        <h1 class="text-center fw-bolder display-1">LENOVO LAPTOP</h1>
+    </section>
+   <div class="container py-5">
+     <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="/2-1024x683.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/lenovo 3-pica.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/lenovo 4.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+   </div>
+
+   
+<section id="collection">
+  <div class="container py-5">
+    <div class="row  flex-row align-items-center g-5 text-primary">
+<!-- Card 1 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="fade-up-right"data-aos-duration="3000">
+  <img src="/lenovo 2.jpg" class="card-img-top " alt="Card 1" >
+  <div class="card-body">
+    <h5 class="card-title">Lenovo ThinkBook</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal1">Read More</button>
+  </div>
+</div>
+</div>
+
+<!-- Modal 1 -->
+<div class="modal fade" id="modal1" tabindex="-1" aria-labelledby="modal1Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal1Label">Lenovo ThinkBook Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class=" row ">
+          <img src="lenovo 2.jpg" alt="">
+           <p class="p-2">The Lenovo ThinkBook is a sleek business laptop with powerful internals and a modern design. Perfect for professionals on the go.</p>
+
+        </div>
+             </div>
+    </div>
+  </div>
+</div>
+
+<!-- Card 2 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="flip-down"data-aos-duration="3000">
+  <img src="/lenovo6.jpg" class="card-img-top" alt="Card 2">
+  <div class="card-body">
+    <h5 class="card-title">Lenovo</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal2">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="modal2Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal2Label">Lenovo</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+       <div>
+         <img src="/lenovo6.jpg" alt="">
+         <ul class="p-2">
+              <li>14" FHD (1920 x 1080), IPS, Anti-Glare</li>
+              <li>512GB Solid State Drive (SSD), 16 GB DDR</li>
+              <li>Backlit Keyboard, 802.11ac Wi-Fi Bluetooth 4.1</li>
+              <li>Integrated Intel Iris Plus Graphics</li>
+            </ul>
+       </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Card 3 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="fade-up-left"data-aos-duration="3000">
+  <img src="/image.png" class="card-img-top" alt="Card 3">
+  <div class="card-body">
+    <h5 class="card-title">Lenovo IdeaPad</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal3">Read More</button>
+  </div>
+</div>
+
+</div>
+<!-- Modal 3 -->
+<div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="modal3Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal3Label">Lenovo IdeaPad Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div>
+          <img src="image.png" alt="">
+           <ul class="p-3">
+              <li>The new generation of IdeaPad Pro 5i</li>
+              <li>The latest IdeaPad Slim 5i and IdeaPad Slim</li>
+              <li>Offering 2-in-1 agility for productivity</li>
+              <li>New 9-inch Lenovo Tab M9 offers</li>
+            </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 4 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="fade-up-right"data-aos-duration="3000">
+  <img src="/lenvo7.webp" class="card-img-top" alt="Card 4">
+  <div class="card-body">
+    <h5 class="card-title">Lenovo Legion</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal4">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 4 -->
+<div class="modal fade" id="modal4" tabindex="-1" aria-labelledby="modal4Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal4Label">Lenovo Legion</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+<div>
+  <img src="lenvo7.webp" alt="">
+          <p><ul>
+              <li>Next-gen memory capabilities with up to 32GB</li>
+              <li>The next step in cooling tech is here</li>
+              <li>Optional 240Hz variable refresh rate</li>
+            </ul>
+          </p>
+</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 5 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card"data-aos="flip-down"data-aos-duration="3000">
+  <img src="/lenovo 8.avif" class="card-img-top" alt="Card 5">
+  <div class="card-body">
+    <h5 class="card-title">PRO The Smart Choice Of Power</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal5">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 5 -->
+<div class="modal fade" id="modal5" tabindex="-1" aria-labelledby="modal5Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal5Label">PRO The Smart Choice Of Power</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+       <div>
+        <img src="/lenovo 8.avif" alt="">
+         <ul class="p-3">
+              <li>The most powerful IdeaPads</li>
+              <li>Reliably handle a variety of intensive tasks</li>
+              <li>No matter which way your hybrid life takes you</li>
+            </ul>
+       </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 6 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="fade-up-left"data-aos-duration="3000">
+  <img src="/lenovo 9.avif" class="card-img-top" alt="Card 6">
+  <div class="card-body">
+    <h5 class="card-title">Lenovo ThinkPad P1</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal6">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 6 -->
+<div class="modal fade" id="modal6" tabindex="-1" aria-labelledby="modal6Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal6Label">Lenovo ThinkPad P1</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+       <div>
+        <img src="/lenovo 9.avif" alt="">
+         <ul class="p-3">
+              <li>16" mobile workstation with AI efficiency</li>
+              <li>Up to NVIDIA RTX PRO™ 2000 Blackwell graphics</li>
+              <li>Enterprise-grade performance with Intel vPro®</li>
+            </ul>
+       </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 7 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card" data-aos="fade-up-right"data-aos-duration="3000">
+  <img src="/lenvo10.avif" class="card-img-top" alt="Card 7">
+  <div class="card-body">
+    <h5 class="card-title">14ʺ Premium Laptop</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal5">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 7 -->
+<div class="modal fade" id="modal7" tabindex="-1" aria-labelledby="modal7Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal7Label">14ʺ Premium Laptop</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+       <div>
+        <img src="lenvo10.avif" alt="">
+           <ul class="p-3">
+              <li>14ʺ premium Copilot+ AI PC</li>
+              <li>The latest IdeaPad Slim 5i and IdeaPad Slim</li>
+            </ul>
+       </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 8 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card"data-aos="flip-down"data-aos-duration="3000">
+  <img src="/lenvo 11.avif" class="card-img-top" alt="Card 8">
+  <div class="card-body">
+    <h5 class="card-title">Lenovo LOQ Essential</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal8">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 8 -->
+<div class="modal fade" id="modal8" tabindex="-1" aria-labelledby="modal8Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal8Label">Lenovo LOQ Essential</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+      <div>
+        <img src="/lenvo 11.avif" alt="">
+         <ul class="p-3">
+              <li>Built to power AAA play with Intel® Core™ HX-series</li>
+              <li>Latest NVIDIA® GeForce RTX™ 50 Series graphics</li>
+              <li>Designed to move, styled to match</li>
+            </ul>
+      </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Card 9 -->
+<div class="col-12 col-md-6 col-lg-4">
+  <div class="card"data-aos="fade-up-left"data-aos-duration="3000">
+  <img src="/lenvo 14.jpg" class="card-img-top" alt="Card 9">
+  <div class="card-body">
+    <h5 class="card-title">Lenovo IdeaPad 5 2-in-1 14 - AMD</h5>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal9">Read More</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Modal 9 -->
+<div class="modal fade" id="modal9" tabindex="-1" aria-labelledby="modal9Label" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal9Label">Lenovo IdeaPad 5 2-in-1 14 - AMD</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+     <div>
+      <img src="lenvo 14.jpg" alt="">
+       <p class="p-3">Lenovo IdeaPad 5 2-in-1 14 - AMD Ryzen 7 8845HS 8-Core Processor 16-GB 1-TB SSD Integrated AMD Radeon 780M GC 14" WUXGA 1200p IPS 300nits 60Hz Touchscreen Convertible Display DolbyAudio Backlit KB FP Reader W11 TPM 2.0 (Cosmic Blue, Open Box)</p>
+     </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    </div>
+  </div>
+
+      
+   
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- aos javascript -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+
+</html>  
